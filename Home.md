@@ -1,8 +1,8 @@
-# Wobbler Hub
+# Wobbler Hub - Home
 
 The official hub for [Wobbler](https://store.steampowered.com/app/2960830/Wobbler/) lives [here, on GitHub](https://github.com/Blue-Guy-Entertainment/wobbler-hub/), where we will organize reports, feedback, and wikis/info.
 
-***WIP***
+***STILL UNDER CONSTRUCTION.***
 
 [Wikis will be primarily maintained on GitHub](https://github.com/Blue-Guy-Entertainment/wobbler-hub/wiki), but will also be synced to the https://blueguyentertainment.com/wobbler/wiki pages (soon™).
 
