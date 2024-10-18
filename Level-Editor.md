@@ -1,6 +1,7 @@
 # Level Editor Manual
 ***BEWARE:*** *This manual is still under construction. Some parts may still be incomplete or outdated.*
 
+[← Back to wiki home](./)
 ### Table of Contents:
 - [1. Fundamentals](#1-fundamentals)
 - [2. Tools](#2-tools)
@@ -98,7 +99,7 @@ You can also copy/paste your entire selection. Unfortunately, there's no way to 
 
 If pasting literally, any references to nodeIDs (e.g from a trigger hiding or showing another node) will be kept as-is, continuing to target the originally copied node. If pasting relatively, any references to nodeIDs where the target nodeID is included in the clipboard will be referencing the newly pasted node matching the original one, rather than the originally copied one. If the target nodeID wasn't in the clipboard, it will continue to target the originally defined nodeID.
 
-#### 3. Models
+### 3. Models
 Models are seperated by category: Function, Normal, and Smoothed.
 
 - ***Function*** models either provide critical race-related functions (Start, Finish, Checkpoints), or access to advanced behaviors (Triggers, Speedboosts, Lights). Note that checkpoints also act as triggers, so you can access advanced behaviors from those as well.
@@ -108,11 +109,41 @@ Models are seperated by category: Function, Normal, and Smoothed.
 The vast majority of models are, by default, contained within a perfect 1x1x1 area, just like the cube. There are however a few exceptions to this: Planes, Walls, and Triangles. These nodes are, by default, placed just outside of their grid position, by a 0.01 offset. For planes & triangles, they are just under the grid position, for walls, they are just outside the grid position from the side. These nodes also have a 0.01 width by default. This means that a plane or triangle will perfectly align with a cube that's 1 height layer under it, and a wall will perfectly align with a cube that's 1 grid position beside it.
 
 ### 4. Save Dialog
-WIP | will explain thumbnail generation + validation limits
+If you want to change your creator name, you must either change your Steam name, or change your name from the settings and enable "Always use below Non-Steam Name".
+
+**Validation limits:**
+- Creator name: 32 characters max
+- Level name: 64 characters max
+- Description: 1024 characters max (you will be able to edit the actual description on steam afterwards)
+
+**Thumbnail generation:**
+- There are options to round your position or aim angle so that you can get a precise shot if you'd like.
+- Similarly to the 3D preview in the level editor, you can move and aim around in this view, as well as scroll to zoom out or zoom in.
+- Once ready, simply save the thumbnail and it will be saved in the `SerializedBinaryData/levels/thumbs` folder. Thumbnails aren't versioned like the levels are, so this folder shouldn't get filled up much.
 
 ### 5. Level Publish & Workshop Upload
-WIP | will explain publish vs workshop upload, explain thumbnail paths and how you can replace thumbnail manually
+There's four small steps you must do before uploading your level to the workshop.
+
+1. Beat your level at least once (get the best PB you can)
+2. "*Publish*" your level. To do this, you must load the level from the level editor, and then either beat it or open the pause menu and press "Publishing Actions" to find the "Publish level" button.
+
+    This does not upload it to the workshop, all it does is associate your PB replay with the level. Note that this also "copies" your level into the `published` folder. You'll have to load this version of the level in order to upload it to the workshop. You should also be able to do it right after publishing, but be careful not to load from the unpublished version after it's been published.
+3. Now that your level is published, you can upload it to the steam workshop via the in-game UI. Before this though, make sure you have agreed to the [Steam Workshop Legal Agreement](http://steamcommunity.com/sharedfiles/workshoplegalagreement). **You actually have to open this link and click a checkbox while signed into your Steam account, or your level will remain private.**
+4. Now for the actual upload. Find the "Upload Level to Steam Workshop" button the same way you found the "Publish Level" button. From there, it's basically a 1-click process. There will be some oddly timed loading screens, let them cook, and it should be done within a minute or so at most, usually less. The URL to your new workshop level should be opened once the process is complete.
+
+**How to customize your thumbnail before the upload:**
+
+As mentioned above, generated thumbnails are saved into the `SerializedBinaryData/levels/thumbs` folder. Find your level thumbnail in there, open it up in your favorite image editor, and go crazy before uploading it (keep it PG-13 and within limitations of the Workshop Agreement of course). The thumbnail must be saved as .jpg with the exact same filename it was generated with, and it has to stay in the same folder.
 
 ### 6. Steam Cloud
-WIP
+Basically everything that's important gets backed up to Steam Cloud, as long as you leave them in their default paths. I encourage you to also occasionally back some things up yourself if they mean a lot to you.
+
+Note: The `SerializedBinaryData` folder can be found at some variation of `[Steam Install]/SteamApps/common/Wobbler/Wobbler_Data/SerializedBinaryData` depending on your OS.
+
+- All `.bin` files in the `SerializedBinaryData` folder. This includes your settings, stats/achievements, and any copies of those files.
+- All `.lvlbin` files in the `SerializedBinaryData/levels` folder, and any subfolders inside (recursively).
+- All `.replaybin` files in the `SerializedBinaryData/replays` folder, and any subfolders inside (recursively).
+- All `.jpg` files in the `SerializedBinaryData/levels/thumbs` folder.
+
+See for yourself how this is configured in the Steamworks backend (Steam Auto-Cloud configuration):
 ![Steam Auto-Cloud configuration](https://blueguyentertainment.com/content/images/WobblerSteamAutoCloudConfiguration.png)
