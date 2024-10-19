@@ -6,7 +6,7 @@ The official hub for [Wobbler](https://store.steampowered.com/app/2960830/Wobble
 - [Level Editor Manual](./level-editor)
 - [Wobbler Mechanics](./wobbler-mechanics)
 
-[Wikis will be primarily maintained on GitHub](https://github.com/Blue-Guy-Entertainment/wobbler-hub/wiki), but will also be synced to the https://blueguyentertainment.com/wobbler/wiki pages (soon™ to be automated).
+[Wikis will be primarily maintained on GitHub](https://github.com/Blue-Guy-Entertainment/wobbler-hub/wiki), but will also be synced to the https://blueguyentertainment.com/wobbler/wiki pages.
 
 Don't like GitHub? That's understandable. This isn't the only place you can contribute. If you prefer, feel free to choose another of these communities to discuss Wobbler:
 - [Discord](https://discord.gg/CatkCx7cvH)
