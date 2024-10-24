@@ -72,17 +72,17 @@ There is one property to change which nodes it targets on the targeted mouse pos
 
 **NOTE:** nodes on your target mouse position will only be targeted if their root grid position is the same as your mouse position, i.e that node's label is where you mouse is. In other words, if you have a 10x10 floor plane, you can't erase it from just any mouse position where it's seen, but only the one where you placed it, and you may also have to be on the same height level depending on your above targeting selection. This applies to all forms of node targeting in the level editor, including the Select tool.
 
-You can also use the [Select tool](#tool-select) to delete nodes, this could be more convenient if you have multiple overlapping nodes.
+You can also use the [Select tool](#25-tool-select) to delete nodes, this could be more convenient if you have multiple overlapping nodes.
 
 ### 2.3. Tool: Recolor
 This tool recolors targeted nodes using your currently selected color.
 
-This tool uses the same node targeting scheme as the [Erase tool](#tool-erase).
+This tool uses the same node targeting scheme as the [Erase tool](#22-tool-erase).
 
 ### 2.4. Tool: Rotate
 This tool rotates targeted nodes using the supplied vector.
 
-This tool uses the same node targeting scheme as the [Erase tool](#tool-erase).
+This tool uses the same node targeting scheme as the [Erase tool](#22-tool-erase).
 
 ### 2.5. Tool: Select
 This tool allows you to select a rectangular area of nodes to modify their properties, move them, copy/paste them and access advanced behaviors. If you plan to use advanced behaviors, you'll also be using this tool a lot.
