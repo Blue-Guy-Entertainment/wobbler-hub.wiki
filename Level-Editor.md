@@ -1,7 +1,7 @@
 # Level Editor Manual
 ***BEWARE:*** *This manual is still under construction. Some parts may still be incomplete or outdated.*
 
-[← Back to wiki home](./)
+[← Back to wiki home](../)
 ### Table of Contents:
 - [1. Fundamentals](#1-fundamentals)
 - [2. Tools](#2-tools)
